@@ -1,4 +1,4 @@
-#Version: 2.17.0
+#Version: 2.17.1
 
 FROM docker.io/jc21/nginx-proxy-manager:latest
 
